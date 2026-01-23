@@ -5,16 +5,18 @@ Durée : 4 mois (16 semaines)
 Équipe : 2 personnes
 Temps de travail : 8h/semaine/personne
 
-Objectif stage : 
+Objectif du projet : 
+
 * livrer un jeu jouable 
 * Réaliser une documentation de réalisation d'un jeu sur Playdate (README/wiki).
 
 
-4) Plateforme & contraintes
+## Plateforme & contraintes
 
 Support : Console Playdate (écran 1-bit, bouton A/B + D-pad + crank)
 
 Contraintes :
+
 * Lisibilité en noir/blanc (pas de couleur)
 * UI simple (écran petit)
 * Performance stable

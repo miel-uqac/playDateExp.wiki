@@ -1,6 +1,6 @@
 # Objectif du projet 
 
-L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en binome, de 
+L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en binôme, de la phase de définition du jeu au rendu final.
 
 
 # Calendrier de travail

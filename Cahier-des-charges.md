@@ -1,8 +1,11 @@
 ## Contexte du projet 
 
 Projet : Développement d’un jeu pour la console Playdate (Panic).
-Durée : 4 mois (16 semaines)
+
+Durée : 16 semaines
+
 Équipe : 2 personnes
+
 Temps de travail : 8h/semaine/personne
 
 Objectif du projet : 

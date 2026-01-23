@@ -38,9 +38,9 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 
 ## Semaine 4 : 
 
-# Objectif : Finaliser la définition du jeu
+### Objectif : Finaliser la définition du jeu
 
-
+gotu
 
 
 

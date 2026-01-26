@@ -18,7 +18,7 @@ Une fois le téléchargement terminé, lancer l’installateur et finaliser l’
 # Installation des extensions sur VSCode
 
 Une fois VSCode installé et ouvert, vous devrez ajouter deux extensions indispensables au développement sur Playdate.
-Pour cela, allez dans l'onglet **Extensions** de VS Code (dans la barre latérale), et installez :
+Pour cela, allez dans l'onglet *Extensions* de VSCode (dans la barre latérale), et installez :
 
 - "Playdate Debug", qui permet de compiler et lancer le projet directement dans le Playdate Simulator.
 - "Lua", qui fournit la coloration syntaxique et l’assistance pour le langage Lua.
@@ -33,10 +33,10 @@ Vous pouvez la télécharger ou la cloner depuis le dépôt GitHub suivant : *ht
 Ce dépôt fournit une structure de projet Playdate prête à l’emploi, mais une petite adaptation est nécessaire pour coder des jeux sur PlayDate.
 
 Ainsi, après avoir récupéré le template, plusieurs fichiers doivent être nettoyés afin de repartir sur une base minimale :
-- Supprimez le contenu du dossier "builds/"
-- Supprimez le fichier "README" (ou adaptez le pour expliquer votre projet)
-- Vider entièrement le fichier "main.lua" 
-- Supprimez le fichier "Source/pdxinfo" 
+- Supprimez le contenu du dossier `builds/`
+- Supprimez le fichier `README` (ou adaptez le pour expliquer votre projet)
+- Vider entièrement le fichier `main.lua`
+- Supprimez le fichier `Source/pdxinfo` 
 
 Une fois que c'est fait, nous allons maintenant configurer notre projet et effectuer un premier test.
 
@@ -45,8 +45,8 @@ Une fois que c'est fait, nous allons maintenant configurer notre projet et effec
 
 Pour permettre la compilation et le lancement automatique du projet dans le Playdate Simulator, deux fichiers doivent être modifiés :
 
-- .vscode/tasks.json
-- .vscode/launch.json
+- `.vscode/tasks.json`
+- `.vscode/launch.json`
 
 Remplacer le contenu actuel par le suivant : 
 

@@ -87,9 +87,9 @@ end
 ```
 
 ## 4) Pense-bête
-- playdate.update() = boucle principale
-- playdate.getCrankPosition() = angle absolu (0..360)
-- playdate.getCrankChange() = delta depuis dernière frame
-- acceleratedChange = delta accéléré (pas nécessaire pour débuter)
-- playdate.getCrankTicks(n) = crans (menus), nécessite CoreLibs/crank
-- playdate.isCrankDocked() = crank rangée ou non
+- `playdate.update()` = boucle principale
+- `playdate.getCrankPosition()` = angle absolu (0..360)
+- `playdate.getCrankChange()` = delta depuis dernière frame
+- `acceleratedChange = delta` accéléré (pas nécessaire pour débuter)
+- `playdate.getCrankTicks(n)` = crans (menus), nécessite CoreLibs/crank
+- `playdate.isCrankDocked()` = crank rangée ou non

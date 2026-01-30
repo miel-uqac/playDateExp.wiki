@@ -1,6 +1,6 @@
 # Installation du SDK PlayDate (sur Windows UNIQUEMENT)
 
-Pour installer le SDK PlayDate, rendez-vous sur le site officiel de PlayDate, puis cliquer sur "Dev" dans la barre de navigation (lien pratique : https://play.date/dev/).
+Pour installer le SDK PlayDate, rendez-vous sur le site officiel de PlayDate, puis cliquer sur `Dev` dans la barre de navigation (lien pratique : https://play.date/dev/).
 Ensuite, accepter les CGU du SDK, et installer le SDK, et faisant attention à votre OS. Le téléchargement du setup du SDK va se lancer.
 Enfin, ouvrez le fichier téléchargé, puis choisissez un emplacement pour télécharger le SDK. Valider l'installation.
 

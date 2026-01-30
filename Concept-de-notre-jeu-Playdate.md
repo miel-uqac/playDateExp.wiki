@@ -1,13 +1,3 @@
-# Concept 
-
-- une plante grimpante qui monte un mur pour protéger un fleur
-- La plante grandie avec la manivelle. Plus tu tourne vite, plus la plante grandi vite (vitesse minimum quand le joueur tourne la manivelle)
-- la plante peut se déplacer à droite et à gauche via les flèches directionnelles.
-- La plante dois protéger la fleur contre de l'eau qui monte en continu
-- Obstacles générés au fur et à mesure
-- Evènements (l'eau monte plus vite pendant X secondes, la plante monte plus vite pendant X secondes, ...)
-
-
 # Concept du jeu
 
 Le jeu met en scène une plante grimpante dont l’objectif est de protéger une fleur située à son sommet. Pour survivre, le joueur doit faire grandir la plante le plus haut possible le long d’un mur, tout en évitant des obstacles et en fuyant une montée d’eau continue.

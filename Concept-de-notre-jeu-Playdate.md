@@ -16,10 +16,10 @@ Enfin, des évènements temporaires peuvent survenir durant la partie. Ces évè
 # Contrôles 
 
 Voici les contrôles de notre jeu : 
-- Manivelle : Fait grandir la plante plus ou moins vite en fonction de la vitesse de rotation de la manivelle
-- Croix directionnelle : Pour déplacer la plante à droite ou à gauche
-- Bouton B : Permet de mettre le jeu en pause
-- Bouton A : Valider une action dans les menus "démarrer", "pause" et "Game Over"
+- `Manivelle` : Fait grandir la plante plus ou moins vite en fonction de la vitesse de rotation de la manivelle
+- `Croix directionnelle` : Pour déplacer la plante à droite ou à gauche
+- `Bouton B` : Permet de mettre le jeu en pause
+- `Bouton A` : Valider une action dans les menus Démarrer, Pause et Game Over
 
 
 # Obstacles
@@ -33,5 +33,18 @@ Au fur et à mesure de l'ascension, différents obstacles apparaitrons pour emp�
 
 # Dessin du concept
 
-Voici un petit dessin minimaliste expliquant notre concept.
+Voici un petit dessin minimaliste expliquant notre concept. 
 <img width="1136" height="608" alt="dessin_concept" src="https://github.com/user-attachments/assets/bba738c7-17be-440c-b90b-db80016d6b00" />
+
+
+# Idées de concepts non retenues 
+
+- Jeu de rythme avec la manivelle
+    - Différents niveaux avec des musiques différentes.
+    - Le joueur doit tourner la manivelle et appuyer sur les flèches directionnelles en rythme.
+
+- Jeu de plateforme avec système pour remonter le temps via la manivelle
+    - Jeu de plateformes avec différents niveaux
+    - Manivelle pour ralentir/remonter dans le temps dans le niveau.
+
+Ces deux idées n'ont pas étés retenus car elles ont un nombre de niveau fini, ce qui pourrais faire arrêter le joueur. Nous avons finalement opté pour le jeux de la plante grimpante pour sa re-jouabilité et sa prise en main rapide.

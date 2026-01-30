@@ -11,7 +11,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 
 ### Objectif : Découvrir les environnements de travail
 
-### Taches : 
+**Taches :** 
 * Installer le SDK PlayDate
 * Créer un README
 * Documenter l'installation du SDK
@@ -22,9 +22,9 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 
 ### Objectif : Définir le calendrier prévisionnel des taches 
 
-### Taches : 
+**Taches : **
 * Faire le calendrier 
-* Documenter les tutoriels non-officiel pour PlayDate
+* Documenter les tutoriels non-officielle pour PlayDate
 * Création du cahier des charges
 
 
@@ -32,7 +32,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 
 ### Objectif : Définir le jeu et la façon d'utiliser les composantes originales de la console
 
-### Taches : 
+** Taches : **
 * Définir l'objectif du jeu
 * Définir une boucle de gameplay
 * Définir une composante gameplay originale
@@ -42,7 +42,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 
 ### Objectif : Créer un prototype du jeu
 
-Taches : 
+**Taches : **
 * Créer un personnage, avec des mouvements de base
 * Ajouter un objectif simple
 
@@ -51,7 +51,7 @@ Taches :
 
 ### Objectif : Intégration des contrôles PlayDate
 
-### Taches : 
+** Taches : **
 * Se familiariser avec l'utilisation de la crank
 * Intégrer la mécanique au jeu
 * Ajouter des sons/musiques
@@ -61,7 +61,7 @@ Taches :
 
 ### Objectif : Direction artistique finale
 
-### Taches : 
+** Taches : **
 * Finalisation des assets
 * Style visuel final
 
@@ -70,7 +70,7 @@ Taches :
 
 ### Objectif : Systeme de jeu 
 
-### Taches : 
+** Taches : **
 * Codage des ennemis
 * Intégration d'items
 * Ajout d'une progression dans le jeu
@@ -80,7 +80,7 @@ Taches :
 
 ### Objectif : Créer un plus grand contenu pour le jeu
 
-### Taches : 
+** Taches : **
 * Créer des niveaux ou puzzles en plus
 
 
@@ -88,7 +88,7 @@ Taches :
 
 ### Objectif : UI/UX
 
-### Taches : 
+** Taches : **
 * Définir des menus
 * Créer un HUD propres
 
@@ -97,7 +97,7 @@ Taches :
 
 ### Objectif : Polish et playtest
 
-### Taches : 
+** Taches : **
 * Débugage du jeu
 * Playtest externes (amis, famille, colocataires, ...)
 * Collecte de retour et polish du jeu
@@ -107,7 +107,7 @@ Taches :
 
 ### Objectif : Rendu 
 
-### Taches : 
+** Taches : **
 * Rendu 
 * Finalisation de la doc
 * Création d'un mini-trailler de gameplay

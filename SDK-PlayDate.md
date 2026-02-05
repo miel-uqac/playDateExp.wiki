@@ -4,7 +4,7 @@ Pour installer le SDK PlayDate, rendez-vous sur le site officiel de PlayDate, pu
 Ensuite, accepter les CGU du SDK, et installer le SDK, et faisant attention à votre OS. Le téléchargement du setup du SDK va se lancer.
 Enfin, ouvrez le fichier téléchargé, puis choisissez un emplacement pour télécharger le SDK. Valider l'installation.
 
-C'est pret. Le SDK est prêt à etre utiliser !
+C'est bon ! Le SDK est prêt à être utiliser !
 
 
 # Présentatoin du PlayDate Simulator

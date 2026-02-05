@@ -24,7 +24,7 @@ local change, acceleratedChange = playdate.getCrankChange()
 - acceleratedChange : version “accélérée” (style accélération souris)
 
 ### C) Lire en “crans” (ticks) pour faire du step-by-step
-> Idéal pour menus (“un cran = une action”).
+Idéal pour menus (“un cran = une action”).
 -> nécessite import `"CoreLibs/crank"`
 ```lua
 import "CoreLibs/crank"

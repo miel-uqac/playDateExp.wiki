@@ -2,11 +2,9 @@
 
 Projet : Développement d’un jeu pour la console Playdate (Panic).
 
-Durée : 16 semaines
-
-Équipe : 2 personnes
-
-Temps de travail : 8h/semaine/personne
+* Durée : 16 semaines
+* Équipe : 2 personnes
+* Temps de travail : 8h/semaine/personne
 
 Objectif du projet : 
 
@@ -23,17 +21,14 @@ Contraintes :
 * Lisibilité en noir/blanc (pas de couleur)
 * UI simple (écran petit)
 * Performance stable
+* Controles basiques : 
+    * D-pad (Croix directionnel) : déplacement / sélection dans les menus
+    * Bouton A : action principale
+    * Bouton B : action secondaire / retour
+    * Crank : A définir en fonction du jeu 
 
 Technologie utilisée : Lua + SDK Playdate.
 Livraison : Build jouable, code versionné sur GitHub, Documentation des étapes de création en français
-
-
-## Contrôles
-
-D-pad (Croix directionnel) : déplacement / sélection dans les menus
-Bouton A : action principale
-Bouton B : action secondaire / retour
-Crank : A définir en fonction du jeu 
 
 
 ## Fonctionnalités obligatoires 

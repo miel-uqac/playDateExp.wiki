@@ -7,8 +7,8 @@ Ici, on suppose que le SDK Playdate est déjà installé (voir la page SDK Playd
 
 # Installation de Visual Studio Code
 
-Dans un premier temps, il est nécessaire d’installer Visual Studio Code, qui servira d’éditeur de code et d’environnement de développement.
-Dans la suite du Wiki, Visual Studio Code sera abrégé en *VSCode*.
+Dans un premier temps, il est nécessaire d’installer `Visual Studio Code`, qui servira d’éditeur de code et d’environnement de développement.
+Dans la suite du Wiki, Visual Studio Code sera abrégé en `VSCode`.
 
 Vous pouvez télécharger VSCode depuis ce lien : *https://code.visualstudio.com/*
 
@@ -18,10 +18,10 @@ Une fois le téléchargement terminé, lancer l’installateur et finaliser l’
 # Installation des extensions sur VSCode
 
 Une fois VSCode installé et ouvert, vous devrez ajouter deux extensions indispensables au développement sur Playdate.
-Pour cela, allez dans l'onglet *Extensions* de VSCode (dans la barre latérale), et installez :
+Pour cela, allez dans l'onglet `Extensions` de VSCode (dans la barre latérale), et installez :
 
-- "Playdate Debug", qui permet de compiler et lancer le projet directement dans le Playdate Simulator.
-- "Lua", qui fournit la coloration syntaxique et l’assistance pour le langage Lua.
+- `Playdate Debug`, qui permet de compiler et lancer le projet directement dans le Playdate Simulator.
+- `Lua`, qui fournit la coloration syntaxique et l’assistance pour le langage Lua.
 
 Une fois ces extensions installées, vous avez tout installé pour coder sur Playdate !
 
@@ -29,7 +29,7 @@ Une fois ces extensions installées, vous avez tout installé pour coder sur Pla
 # Récupération du template Playdate
 
 Afin de gagner du temps sur la configuration du projet, nous allons utiliser une base de code existante, disponible sur Github.
-Vous pouvez la télécharger ou la cloner depuis le dépôt GitHub suivant : *https://github.com/SquidGodDev/playdate-template*
+Vous pouvez la télécharger ou la cloner depuis le dépôt GitHub suivant : `https://github.com/SquidGodDev/playdate-template`
 Ce dépôt fournit une structure de projet Playdate prête à l’emploi, mais une petite adaptation est nécessaire pour coder des jeux sur PlayDate.
 
 Ainsi, après avoir récupéré le template, plusieurs fichiers doivent être nettoyés afin de repartir sur une base minimale :

@@ -18,7 +18,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 * Créer un tutoriel pour le Getting Started
 
 
-## Semaine 2 :
+## Semaine 2 
 
 **Objectif : Définir le calendrier prévisionnel des taches **
 
@@ -28,7 +28,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 * Création du cahier des charges
 
 
-## Semaine 3 à 4 : 
+## Semaine 3 à 4 
 
 **Objectif : Définir le jeu et la façon d'utiliser les composantes originales de la console**
 
@@ -38,7 +38,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 * Définir une composante gameplay originale
 
 
-## Semaine 5 à 6 : 
+## Semaine 5 à 6 
 
 **Objectif : Créer un prototype du jeu**
 
@@ -47,7 +47,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 * Ajouter un objectif simple
 
 
-## Semaine 7 : 
+## Semaine 7 
 
 **Objectif : Intégration des contrôles PlayDate**
 
@@ -57,7 +57,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 * Ajouter des sons/musiques
 
 
-## Semaine 8 : 
+## Semaine 8 
 
 **Objectif : Direction artistique finale**
 
@@ -66,7 +66,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 * Style visuel final
 
 
-## Semaine 9 à 10 : 
+## Semaine 9 à 10 
 
 **Objectif : Systeme de jeu **
 
@@ -103,7 +103,7 @@ L'objectif du projet est de créer un jeux vidéo sur la console PlayDate en bin
 * Collecte de retour et polish du jeu
 
 
-## Semaine 16 : 
+## Semaine 16 
 
 **Objectif : Rendu **
 

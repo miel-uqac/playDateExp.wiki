@@ -60,6 +60,33 @@ Ces pages documentent les choix techniques et les implémentations réalisées.
 
 Cette section explique comment s'y retrouver dans le code pour modifier, maintenir ou améliorer le projet.
 
+### Rappel de la structure du projet
+
+/source
+
+├── assets/
+
+│   ├── audio/          # Musiques et effets sonores
+
+│   ├── Background/     # Assets du background parallaxe
+
+├── main.lua            # Point d'entrée, boucle de jeu principale
+
+├── plant.lua           # Logique et rendu de la plante
+
+├── obstacles.lua       # Classes des obstacles (Saw, FallingPot)
+
+├── bonus.lua           # Système de bonus collectables
+
+├── audio.lua           # Gestion de l'audio
+
+├── ui.lua              # HUD et menus
+
+├── game_constants.lua  # Toutes les constantes du jeu
+
+└── pdxinfo             # Métadonnées du projet Playdate
+
+
 ### Modifier une constante de gameplay
 
 Toutes les valeurs de réglage du jeu (vitesses, tailles, intervalles, chemins d'assets...) sont centralisées dans `game_constants.lua`. C'est le premier fichier à consulter si vous voulez ajuster le comportement du jeu sans toucher à la logique :

@@ -62,29 +62,17 @@ Cette section explique comment s'y retrouver dans le code pour modifier, mainten
 
 ### Rappel de la structure du projet
 
-/source
-
-├── assets/
-
-│   ├── audio/          # Musiques et effets sonores
-
-│   ├── Background/     # Assets du background parallaxe
-
-├── main.lua            # Point d'entrée, boucle de jeu principale
-
-├── plant.lua           # Logique et rendu de la plante
-
-├── obstacles.lua       # Classes des obstacles (Saw, FallingPot)
-
-├── bonus.lua           # Système de bonus collectables
-
-├── audio.lua           # Gestion de l'audio
-
-├── ui.lua              # HUD et menus
-
-├── game_constants.lua  # Toutes les constantes du jeu
-
-└── pdxinfo             # Métadonnées du projet Playdate
+- assets/
+    - audio/ _______________ # Musiques et effets sonores
+    - Background/_________ # Assets du background parallaxe
+- main.lua __________________ # Point d'entrée, boucle de jeu principale
+- plant.lua __________________ # Logique et rendu de la plante
+- obstacles.lua _____________ # Classes des obstacles
+- bonus.lua ________________ # Système de bonus collectables
+- audio.lua _________________ # Gestion de l'audio
+- ui.lua _____________________ # HUD et menus
+- savedata.lua _____________ # Système de sauvegarde des données
+- game_constants.lua _____ # Toutes les constantes du jeu
 
 
 ### Modifier une constante de gameplay

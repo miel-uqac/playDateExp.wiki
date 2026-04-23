@@ -61,19 +61,19 @@ Ces pages documentent les choix techniques et les implémentations réalisées.
 Cette section explique comment s'y retrouver dans le code pour modifier, maintenir ou améliorer le projet.
 
 ### Rappel de la structure du projet
-
+```
 - assets/
-    - audio/ _______________ # Musiques et effets sonores
-    - Background/_________ # Assets du background parallaxe
-- main.lua __________________ # Point d'entrée, boucle de jeu principale
-- plant.lua __________________ # Logique et rendu de la plante
-- obstacles.lua _____________ # Classes des obstacles
-- bonus.lua ________________ # Système de bonus collectables
-- audio.lua _________________ # Gestion de l'audio
-- ui.lua _____________________ # HUD et menus
-- savedata.lua _____________ # Système de sauvegarde des données
-- game_constants.lua _____ # Toutes les constantes du jeu
-
+    - audio/                  # Musiques et effets sonores
+    - Background/             # Assets du background parallaxe
+- main.lua                    # Point d'entrée, boucle de jeu principale
+- plant.lua                   # Logique et rendu de la plante
+- obstacles.lua               # Classes des obstacles
+- bonus.lua                   # Système de bonus collectables
+- audio.lua                   # Gestion de l'audio
+- ui.lua                      # HUD et menus
+- savedata.lua                # Système de sauvegarde des données
+- game_constants.lua          # Toutes les constantes du jeu
+```
 
 ### Modifier une constante de gameplay
 
